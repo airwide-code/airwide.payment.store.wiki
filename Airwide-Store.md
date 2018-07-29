@@ -1,8 +1,10 @@
 - fork
 https://github.com/stripe/stripe-payments-demo
 
-- wiki
--- https://stripe.com/docs/payment-request-api
--- https://stripe.com/docs/google-pay
+- payment service interface
+- pay req api
+https://stripe.com/docs/payment-request-api
+- google pay
+https://stripe.com/docs/google-pay
 
 
